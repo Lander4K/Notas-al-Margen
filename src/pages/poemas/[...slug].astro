@@ -1,0 +1,29 @@
+---
+import { type CollectionEntry, getCollection, render } from "astro:content";
+import BlogPost from "../../layouts/BlogPost.astro";
+
+export async function getStaticPaths() {
+	const poemas = await getCollection("poemas");
+	return poemas.map((poema) => ({
+		params: { slug: poema.id },
+		props: poema,
+	}));
+}
+
+type Props = CollectionEntry<"poemas">;
+
+const poema = Astro.props;
+const { Content } = await render(poema);
+---
+
+<BlogPost {...poema.data}>
+	<div class="poema">
+		<Content />
+	</div>
+</BlogPost>
+
+<style>
+	:global(.poema p) {
+		text-align: center;
+	}
+</style>
