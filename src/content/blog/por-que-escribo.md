@@ -8,7 +8,7 @@ categories:
 ---
 
 ## Coyuntura Personal
-En pleno siglo XXI estamos viviendo nna de las épocas donde, aun estando más conectados que nunca en la historia de la humanidad, nos sentimos más silenciados que nunca. Los grandes medios de comunicación internacionales captan la mayoría de la atención de la sociedad, mientras que los pequeños escritores se ahogan en sus propias palabras.
+En pleno siglo XXI estamos viviendo una de las épocas donde, aun estando más conectados que nunca en la historia de la humanidad, nos sentimos más silenciados que nunca. Los grandes medios de comunicación internacionales captan la mayoría de la atención de la sociedad, mientras que los pequeños escritores se ahogan en sus propias palabras.
 
 En plena época de inestabilidad internacional, me he sentido con el deber de agarrar un megáfono y compartir lo que pienso con el mundo entero. Porque estoy harto de levantarme cada día y solo ver muertes, guerras, odio y destrucción.
 
